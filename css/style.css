@@ -1,0 +1,151 @@
+body{
+background:url("https://www.transparenttextures.com/patterns/aged-paper.png");
+background-color:#efe6cc;
+margin:0;
+font-family:"Libre Baskerville", serif;
+color:#222;
+}
+
+header{
+text-align:center;
+padding:40px;
+border-bottom:6px double black;
+}
+
+header h1{
+font-family:"Playfair Display", serif;
+font-size:64px;
+letter-spacing:6px;
+margin:0;
+}
+
+header p{
+margin-top:10px;
+font-style:italic;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:25px;
+padding:12px;
+border-bottom:2px solid black;
+background:#e7dcc0;
+}
+
+nav a{
+text-decoration:none;
+font-weight:bold;
+color:black;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:30px;
+}
+
+.headline{
+font-family:"Playfair Display";
+font-size:42px;
+border-bottom:2px solid black;
+padding-bottom:10px;
+margin-top:30px;
+}
+
+.article{
+columns:2;
+column-gap:40px;
+line-height:1.7;
+text-align:justify;
+}
+
+.feature-image{
+width:280px;              /* controls image size */
+float:left;               /* pushes image to left */
+margin:10px 20px 10px 0; /* spacing around image */
+border:3px solid #222;
+filter:grayscale(15%);   /* slight vintage feel */
+}
+
+
+
+.quote-box{
+border-left:6px solid black;
+padding:15px;
+font-style:italic;
+background:#f4ecd6;
+margin:25px 0;
+}
+
+.two-column{
+display:grid;
+grid-template-columns:3fr 1fr;
+gap:30px;
+}
+
+.sidebar-box{
+border:2px solid black;
+padding:12px;
+background:#f5edd8;
+margin-bottom:20px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+border:3px solid #222;
+}
+
+.photo-strip{
+display:flex;
+gap:10px;
+margin-top:20px;
+}
+
+.photo-strip img{
+width:100%;
+border:2px solid black;
+}
+
+.timeline-item{
+border-left:3px solid black;
+padding-left:15px;
+margin-bottom:25px;
+}
+
+.ad{
+border:1px solid black;
+background:#f5edd8;
+padding:12px;
+margin-bottom:12px;
+}
+
+.stamp{
+border:3px dashed black;
+padding:10px;
+text-align:center;
+font-weight:bold;
+margin-top:20px;
+background:#efe4c8;
+}
+
+.divider{
+border-top:3px double black;
+margin:30px 0;
+}
+
+footer{
+text-align:center;
+border-top:4px double black;
+padding:20px;
+margin-top:50px;
+font-size:14px;
+}
